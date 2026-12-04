@@ -1,4 +1,4 @@
-## Updated on 2026.12.03
+## Updated on 2026.12.04
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -16,6 +16,26 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Tolga Birdal Team|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
+|**2026-12-03**|**SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning**|Yuliang Guo Team|[2612.06289](http://arxiv.org/abs/2612.06289)|null|
+|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Ken Goldberg Team|[2612.06252](http://arxiv.org/abs/2612.06252)|null|
+|**2026-12-03**|**Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning**|John Sous Team|[2612.06223](http://arxiv.org/abs/2612.06223)|null|
+|**2026-12-03**|**WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning**|Zuxuan Wu Team|[2612.06185](http://arxiv.org/abs/2612.06185)|null|
+|**2026-12-03**|**NetHack+: A Configurable Environment for Long-Horizon Agent Research**|Seth Karten Team|[2612.06161](http://arxiv.org/abs/2612.06161)|**[link](https://github.com/liujonathan24/NetHack-hub)**|
+|**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Yixing Gao Team|[2612.06133](http://arxiv.org/abs/2612.06133)|**[link](https://jiahangbai.github.io/S2Mem/)**|
+|**2026-12-03**|**PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation**|Danda Pani Paudel Team|[2612.06124](http://arxiv.org/abs/2612.06124)|null|
+|**2026-12-03**|**StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion**|Moritz Bächer Team|[2612.06111](http://arxiv.org/abs/2612.06111)|null|
+|**2026-12-03**|**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**|Jianyu Chen Team|[2612.06021](http://arxiv.org/abs/2612.06021)|null|
+|**2026-12-03**|**Next-WAM: Any-to-any World Action Model for Robotic Manipulation**|Xiangyu Yue Team|[2612.05971](http://arxiv.org/abs/2612.05971)|null|
+|**2026-12-03**|**Cosmos as a Few-Shot Robot Learner**|Andrew F. Luo Team|[2612.05803](http://arxiv.org/abs/2612.05803)|**[link](https://github.com/janChen0310/cosmos_few_shot)**|
+|**2026-12-03**|**DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning**|Koichi Hashimoto Team|[2612.05756](http://arxiv.org/abs/2612.05756)|null|
+|**2026-12-03**|**What Transfers to Action: Linking VLM Capabilities to VLA Performance**|Yu Zhang Team|[2612.05699](http://arxiv.org/abs/2612.05699)|null|
+|**2026-12-03**|**Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors**|Shaqi Luo Team|[2612.05666](http://arxiv.org/abs/2612.05666)|null|
+|**2026-12-03**|**Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements**|Yang Zhang Team|[2612.05635](http://arxiv.org/abs/2612.05635)|null|
+|**2026-12-03**|**Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning**|Xiaoyuan Cheng Team|[2612.05579](http://arxiv.org/abs/2612.05579)|null|
+|**2026-12-03**|**FlowForce: Hand Contact Force Estimation from Surface Electromyography via Conditional Flow Matching**|Yu Zhu Team|[2612.05279](http://arxiv.org/abs/2612.05279)|null|
+|**2026-12-03**|**UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning**|Yunzhu Li Team|[2612.05265](http://arxiv.org/abs/2612.05265)|null|
+|**2026-12-03**|**StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation**|Xinyu Wu Team|[2612.05221](http://arxiv.org/abs/2612.05221)|null|
 |**2026-12-02**|**AnyH: One Action-Chunking Policy for Any Execution Horizon**|Mike Zheng Shou Team|[2612.04360](http://arxiv.org/abs/2612.04360)|**[link](https://enderfga.cn/AnyH.)**|
 |**2026-12-02**|**Grounded Policy Learning for Computer Use Agents**|Jinwoo Shin Team|[2612.04357](http://arxiv.org/abs/2612.04357)|null|
 |**2026-12-02**|**Rover: Interaction-Preserving Video Reshooting**|Jiawei Ren Team|[2612.04354](http://arxiv.org/abs/2612.04354)|**[link](https://research.nvidia.com/labs/sil/projects/rover/)**|
@@ -4291,12 +4311,32 @@
 |**2018-10-09**|**Robustness via Retrying: Closed-Loop Robotic Manipulation with Self-Supervised Learning**|Chelsea Finn Team|[1810.03043](http://arxiv.org/abs/1810.03043)|null|
 |**2017-10-27**|**Learning Robotic Manipulation of Granular Media**|Sergey Levine Team|[1709.02833](http://arxiv.org/abs/1709.02833)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## VLM
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Agentic Policies: A Tutorial**|Dylan P. Losey Team|[2612.06301](http://arxiv.org/abs/2612.06301)|null|
+|**2026-12-03**|**FireAnt: Efficient on-device agentic phone control**|Bence Major Team|[2612.06285](http://arxiv.org/abs/2612.06285)|null|
+|**2026-12-03**|**QAPT: Question-Aware Path Tracing for Vision-Language Models**|Matthias Nießner Team|[2612.06237](http://arxiv.org/abs/2612.06237)|null|
+|**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Yixing Gao Team|[2612.06133](http://arxiv.org/abs/2612.06133)|**[link](https://jiahangbai.github.io/S2Mem/)**|
+|**2026-12-03**|**CAMP: Selection-Free Test-Time Out-of-Distribution Detection with Vision-Language Models**|Seoung Bum Kim Team|[2612.06022](http://arxiv.org/abs/2612.06022)|null|
+|**2026-12-03**|**Tracing Perceptual Transfer in Vision-Language Models via Model Merging**|Zhiqiang Gao Team|[2612.05958](http://arxiv.org/abs/2612.05958)|null|
+|**2026-12-03**|**Counterfactual First-Success Injection for Text-to-Image Diffusion RL**|Cho-Jui Hsieh Team|[2612.05897](http://arxiv.org/abs/2612.05897)|null|
+|**2026-12-03**|**CARE: Clinically Aligned Retrieval Evidence for Consistent Radiology Report Generation**|Jiaxin Ma Team|[2612.05878](http://arxiv.org/abs/2612.05878)|null|
+|**2026-12-03**|**MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine**|Yan Wang Team|[2612.05872](http://arxiv.org/abs/2612.05872)|**[link](https://github.com/byhwhite/MedDM-Bench)**|
+|**2026-12-03**|**GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning**|Jinqiao Wang Team|[2612.05871](http://arxiv.org/abs/2612.05871)|null|
+|**2026-12-03**|**ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors**|Sehoon Ha Team|[2612.05833](http://arxiv.org/abs/2612.05833)|**[link](https://dnjsxor999.github.io/Agentic-Motion-Adaptation/)**|
+|**2026-12-03**|**What Transfers to Action: Linking VLM Capabilities to VLA Performance**|Yu Zhang Team|[2612.05699](http://arxiv.org/abs/2612.05699)|null|
+|**2026-12-03**|**When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT**|Aniello Raffaele Patrone Team|[2612.05650](http://arxiv.org/abs/2612.05650)|**[link](https://github.com/nellopai/pusht-vla)**|
+|**2026-12-03**|**Seg-RSI: Harness-Tool Co-Evolution for Reasoning Segmentation**|Wenbing Huang Team|[2612.05647](http://arxiv.org/abs/2612.05647)|null|
+|**2026-12-03**|**ReferClearly - Enabling Referring Segmentation on Specialized Domains with Expressions from Reinforcement Learning Enhanced VLMs**|Joachim Denzler Team|[2612.05643](http://arxiv.org/abs/2612.05643)|null|
+|**2026-12-03**|**The Binary Speaks: Fine-Tuning a Vision-Language Model to Identify and Describe Malware from its Bytes**|Antonino Nocera Team|[2612.05620](http://arxiv.org/abs/2612.05620)|null|
+|**2026-12-03**|**Selecting Meaningful Images: The Importance of Global and Local Visual Cues in EQA**|Ronald Poppe Team|[2612.05580](http://arxiv.org/abs/2612.05580)|null|
+|**2026-12-03**|**Constrained Search Spaces for Cost-Efficient Video Understanding Harnesses**|Kyong Hwan Jin Team|[2612.05546](http://arxiv.org/abs/2612.05546)|null|
+|**2026-12-03**|**Similar yet Better Apart: Learning Routable and Specialized CLIP Experts for General Continual Learning**|Liyuan Wang Team|[2612.05488](http://arxiv.org/abs/2612.05488)|null|
+|**2026-12-03**|**Source-Free Cross-Domain Continual Learning via Orthogonal Sharpness-Aware Vision Language Models**|Sunu Wibirama Team|[2612.05443](http://arxiv.org/abs/2612.05443)|**[link](https://github.com/amri-muhaimin-au/osa-vlm)**|
 |**2026-12-02**|**SpatialDarwin: Harness Evolution for Spatial Reasoning**|Pankaj Nathani Team|[2612.04338](http://arxiv.org/abs/2612.04338)|null|
 |**2026-12-02**|**Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization**|Wenbin Li Team|[2612.04275](http://arxiv.org/abs/2612.04275)|null|
 |**2026-12-02**|**Additive write-time verification corrects early-committed visual errors**|Pietro Liò Team|[2612.04227](http://arxiv.org/abs/2612.04227)|null|
@@ -11053,12 +11093,32 @@
 |**2024-04-19**|**VLP: A Survey on Vision-Language Pre-training**|Bo Xu Team|[2202.09061](http://arxiv.org/abs/2202.09061)|null|
 |**2022-10-07**|**Learning to Prompt for Vision-Language Models**|Ziwei Liu Team|[2109.01134](http://arxiv.org/abs/2109.01134)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## VLA
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Introspective Features for Failure Prediction in Vision-Language-Action Models**|Tesca Fitzgerald Team|[2612.06308](http://arxiv.org/abs/2612.06308)|null|
+|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Ken Goldberg Team|[2612.06252](http://arxiv.org/abs/2612.06252)|null|
+|**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Yixing Gao Team|[2612.06133](http://arxiv.org/abs/2612.06133)|**[link](https://jiahangbai.github.io/S2Mem/)**|
+|**2026-12-03**|**Exploration through Splicing**|Lior Wolf Team|[2612.06076](http://arxiv.org/abs/2612.06076)|null|
+|**2026-12-03**|**Scaling Neural Network Verification with Distributed $αβ$ -CROWN**|Huan Zhang Team|[2612.06067](http://arxiv.org/abs/2612.06067)|null|
+|**2026-12-03**|**DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks**|Xun Zhao Team|[2612.06043](http://arxiv.org/abs/2612.06043)|**[link](https://demoprior2026.github.io/)**|
+|**2026-12-03**|**DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models**|Jinqiao Wang Team|[2612.06007](http://arxiv.org/abs/2612.06007)|null|
+|**2026-12-03**|**Next-WAM: Any-to-any World Action Model for Robotic Manipulation**|Xiangyu Yue Team|[2612.05971](http://arxiv.org/abs/2612.05971)|null|
+|**2026-12-03**|**Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures**|Chunhua Shen Team|[2612.05836](http://arxiv.org/abs/2612.05836)|null|
+|**2026-12-03**|**Learning Task Completion: Unified Training for VLA and Egocentric Video**|Mike Zheng Shou Team|[2612.05789](http://arxiv.org/abs/2612.05789)|null|
+|**2026-12-03**|**Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models**|Oier Mees Team|[2612.05733](http://arxiv.org/abs/2612.05733)|**[link](https://adaptive-vla-reasoning.github.io/)**|
+|**2026-12-03**|**ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice**|Guanwu Li Team|[2612.05720](http://arxiv.org/abs/2612.05720)|null|
+|**2026-12-03**|**What Transfers to Action: Linking VLM Capabilities to VLA Performance**|Yu Zhang Team|[2612.05699](http://arxiv.org/abs/2612.05699)|null|
+|**2026-12-03**|**Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors**|Shaqi Luo Team|[2612.05666](http://arxiv.org/abs/2612.05666)|null|
+|**2026-12-03**|**When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT**|Aniello Raffaele Patrone Team|[2612.05650](http://arxiv.org/abs/2612.05650)|**[link](https://github.com/nellopai/pusht-vla)**|
+|**2026-12-03**|**Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements**|Yang Zhang Team|[2612.05635](http://arxiv.org/abs/2612.05635)|null|
+|**2026-12-03**|**Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval**|Mai Nishimura Team|[2612.05625](http://arxiv.org/abs/2612.05625)|null|
+|**2026-12-03**|**When Action History Overrides Vision: Understanding and Mitigating Late-Layer Copying in Multimodal Game Agents**|Wei Wang Team|[2612.05412](http://arxiv.org/abs/2612.05412)|null|
+|**2026-12-03**|**Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies**|Yang Li Team|[2612.05317](http://arxiv.org/abs/2612.05317)|null|
+|**2026-12-03**|**CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation**|Jiahuan Zhou Team|[2612.05268](http://arxiv.org/abs/2612.05268)|null|
 |**2026-12-02**|**Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action**|Xiao Liang Team|[2612.04141](http://arxiv.org/abs/2612.04141)|null|
 |**2026-12-02**|**SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation**|Xuelong Li Team|[2612.04110](http://arxiv.org/abs/2612.04110)|null|
 |**2026-12-02**|**PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation**|Jiankang Deng Team|[2612.04051](http://arxiv.org/abs/2612.04051)|**[link](https://PACE-embodied-robotics.github.io)**|
@@ -13580,12 +13640,17 @@
 |**2022-08-16**|**A Dataset for Interactive Vision-Language Navigation with Unknown Command Feasibility**|Bryan A. Plummer Team|[2202.02312](http://arxiv.org/abs/2202.02312)|null|
 |**2017-04-25**|**An Analysis of Action Recognition Datasets for Language and Vision Tasks**|Frank Keller Team|[1704.07129](http://arxiv.org/abs/1704.07129)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## Humanoid
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos**|Koki Nagano Team|[2612.06297](http://arxiv.org/abs/2612.06297)|**[link](https://research.nvidia.com/labs/amri/projects/RoboLINE)**|
+|**2026-12-03**|**RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model**|Bin He Team|[2612.06159](http://arxiv.org/abs/2612.06159)|null|
+|**2026-12-03**|**Autonomous Archery with a Humanoid Robot**|MengCheng Lau Team|[2612.06032](http://arxiv.org/abs/2612.06032)|**[link](https://events.avisengine.com/conferences/summit26)**|
+|**2026-12-03**|**Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors**|Shaqi Luo Team|[2612.05666](http://arxiv.org/abs/2612.05666)|null|
+|**2026-12-03**|**MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions**|Shiguang Shan Team|[2612.05191](http://arxiv.org/abs/2612.05191)|null|
 |**2026-12-02**|**SomaWAM: Learning How the Body Meets the World**|Shanghang Zhang Team|[2612.04358](http://arxiv.org/abs/2612.04358)|**[link](https://wang-yinxi.github.io/SomaWAM/)**|
 |**2026-12-02**|**EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands**|Xingxing Zuo Team|[2612.03948](http://arxiv.org/abs/2612.03948)|null|
 |**2026-12-02**|**State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots**|Eiichi Yoshida Team|[2612.03166](http://arxiv.org/abs/2612.03166)|null|
@@ -14418,12 +14483,16 @@
 |**2016-07-19**|**Design and implementation of computational platform for social-humanoid robot Lumen as an exhibition guide in Electrical Engineering Days 2015**|Ary Setijadi Prihatmanto Team|[1607.04763](http://arxiv.org/abs/1607.04763)|null|
 |**2016-11-18**|**Gaze Stabilization for Humanoid Robots: a Comprehensive Framework**|Lorenzo Natale Team|[1411.3525](http://arxiv.org/abs/1411.3525)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## Dexterous
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Tolga Birdal Team|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
+|**2026-12-03**|**Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients**|Wei Zhang Team|[2612.06199](http://arxiv.org/abs/2612.06199)|null|
+|**2026-12-03**|**WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning**|Zuxuan Wu Team|[2612.06185](http://arxiv.org/abs/2612.06185)|null|
+|**2026-12-03**|**DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning**|Koichi Hashimoto Team|[2612.05756](http://arxiv.org/abs/2612.05756)|null|
 |**2026-12-02**|**EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands**|Xingxing Zuo Team|[2612.03948](http://arxiv.org/abs/2612.03948)|null|
 |**2026-12-02**|**WARM-T: A Whole Arm Teleoperation Framework for Dexterous Manipulation and Robot Learning**|Fulvio Forni Team|[2612.03667](http://arxiv.org/abs/2612.03667)|**[link](https://cam-cambridge.github.io/warm-t-website)**|
 |**2026-12-02**|**UA-WAM: Unified Action Representation For World Action Model**|Yuanxin Zhong Team|[2612.03374](http://arxiv.org/abs/2612.03374)|null|
@@ -15143,5 +15212,5 @@
 |**2018-06-27**|**Learning Complex Dexterous Manipulation with Deep Reinforcement Learning and Demonstrations**|Sergey Levine Team|[1709.10087](http://arxiv.org/abs/1709.10087)|**[link](https://sites.google.com/view/deeprl-dexterous-manipulation)**|
 |**2017-03-21**|**Learning Dexterous Manipulation for a Soft Robotic Hand from Human Demonstration**|Pieter Abbeel Team|[1603.06348](http://arxiv.org/abs/1603.06348)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
