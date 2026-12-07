@@ -4375,7 +4375,7 @@ layout: default
 |**2026-12-02**|**The Change You Want To Talk About: Spatial and narrative Change Detection in Earth Observation with a single VLM architecture**|Nicolas Gonthier Team|[2612.03848](http://arxiv.org/abs/2612.03848)|null|
 |**2026-12-02**|**KnowinBrain-1.5: Building an Embodied Vision-Language Model through Supervision and Capability Integration**|Yinchuan Li Team|[2612.03702](http://arxiv.org/abs/2612.03702)|null|
 |**2026-12-02**|**Looked Up, Not Reconstructed: Vision-Language Models Retrieve Each Box Coordinate at Its Own Decoding Steps**|Xintong Wang Team|[2612.03683](http://arxiv.org/abs/2612.03683)|null|
-|**2026-12-02**|**Where Language Lives: Investigating Code-Switching Across Modalities in Small Vision-Language Models**| Akshata Team|[2612.03605](http://arxiv.org/abs/2612.03605)|null|
+|**2026-12-02**|**Where Language Lives: Investigating Code-Switching Across Modalities in Small Vision-Language Models**|Akshata Team|[2612.03605](http://arxiv.org/abs/2612.03605)|null|
 |**2026-12-02**|**Leveraging Ecological Context in Biological Foundation Models at Scale**|Sareh Rowlands Team|[2612.03568](http://arxiv.org/abs/2612.03568)|null|
 |**2026-12-02**|**Nuqta OCR: Open Vision-Language Models for Arabic Document OCR with Faithful Diacritics (Tashkeel)**|Ahmed ElSayed Mohamed Ibrahim Team|[2612.03484](http://arxiv.org/abs/2612.03484)|**[link](https://github.com/SalahAlHaismawi/nuqta-ocr)**|
 |**2026-12-02**|**Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics**|Chau Yuen Team|[2612.03471](http://arxiv.org/abs/2612.03471)|**[link](https://lixin.ai/PhysVideo)**|
@@ -13728,7 +13728,7 @@ layout: default
 |**2026-11-24**|**HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots**|Cheng Wang Team|[2611.27181](http://arxiv.org/abs/2611.27181)|null|
 |**2026-11-19**|**PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation**|Ioannis Havoutis Team|[2611.26596](http://arxiv.org/abs/2611.26596)|null|
 |**2026-11-19**|**PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity**|Ngan Le Team|[2611.26565](http://arxiv.org/abs/2611.26565)|null|
-|**2026-11-19**|**Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience**| EngineAI Team|[2611.26420](http://arxiv.org/abs/2611.26420)|**[link](https://engineai-robotics.github.io/Awaken-HI)**|
+|**2026-11-19**|**Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience**|EngineAI Team|[2611.26420](http://arxiv.org/abs/2611.26420)|**[link](https://engineai-robotics.github.io/Awaken-HI)**|
 |**2026-11-19**|**Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network**|Olivier Stasse Team|[2611.26074](http://arxiv.org/abs/2611.26074)|null|
 |**2026-11-19**|**Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning**|Kevin Sebastian Luck Team|[2611.26054](http://arxiv.org/abs/2611.26054)|null|
 |**2026-11-18**|**ReLoco: Unified Humanoid Locomotion and Fall Recovery via Behavior-Conditioned Motion Priors**|Shiqi Li Team|[2611.23916](http://arxiv.org/abs/2611.23916)|null|
