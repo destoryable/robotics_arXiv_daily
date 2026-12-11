@@ -2,13 +2,33 @@
 layout: default
 ---
 
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Manipulation
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**|Wenjun Wu Team|[2612.17024](http://arxiv.org/abs/2612.17024)|null|
+|**2026-12-10**|**MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos**|Xiangyang Ji Team|[2612.16918](http://arxiv.org/abs/2612.16918)|**[link](https://weiyu0726.github.io/midivla/)**|
+|**2026-12-10**|**CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies**|Weiming Zhi Team|[2612.16912](http://arxiv.org/abs/2612.16912)|**[link](https://123qwedsa123.github.io/CodeScaff/)**|
+|**2026-12-10**|**Simulator-Based Machine Learning for Picking Up and Manipulating Tangled Wires**|Jad Tarifi Team|[2612.16904](http://arxiv.org/abs/2612.16904)|null|
+|**2026-12-10**|**What to Follow in In-Context Imitation Learning**|Jian Ding Team|[2612.16879](http://arxiv.org/abs/2612.16879)|**[link](https://xianjiedai.github.io/what-to-follow-page)**|
+|**2026-12-10**|**Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware**|Yu Wang Team|[2612.16584](http://arxiv.org/abs/2612.16584)|null|
+|**2026-12-10**|**AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning**|Yiqun Li Team|[2612.16464](http://arxiv.org/abs/2612.16464)|null|
+|**2026-12-10**|**FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models**|Li Du Team|[2612.16444](http://arxiv.org/abs/2612.16444)|null|
+|**2026-12-10**|**GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models**|Jiayu Chen Team|[2612.16438](http://arxiv.org/abs/2612.16438)|null|
+|**2026-12-10**|**SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery**|Chao Yao Team|[2612.16278](http://arxiv.org/abs/2612.16278)|null|
+|**2026-12-10**|**GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior**|Chen Lv Team|[2612.16256](http://arxiv.org/abs/2612.16256)|null|
+|**2026-12-10**|**Learning Latent Skills for Hierarchical World Models**|Si Wu Team|[2612.16244](http://arxiv.org/abs/2612.16244)|null|
+|**2026-12-10**|**Visual State-Attention Stagnation for Detecting and Escaping VLA Failures**|Jonghyun Choi Team|[2612.16143](http://arxiv.org/abs/2612.16143)|**[link](https://hyeonbeomchoi.github.io/projects/vsas/)**|
+|**2026-12-10**|**Live Imitation: Robot Learning in Minutes**|Chelsea Finn Team|[2612.16126](http://arxiv.org/abs/2612.16126)|**[link](https://aneeshers.github.io/live-imitation/)**|
+|**2026-12-10**|**How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies**|Wenqi Ren Team|[2612.16123](http://arxiv.org/abs/2612.16123)|null|
+|**2026-12-10**|**When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance**|Yong-Lu Li Team|[2612.16040](http://arxiv.org/abs/2612.16040)|null|
+|**2026-12-10**|**Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models**|Stefano Ambrogio Team|[2612.15996](http://arxiv.org/abs/2612.15996)|null|
+|**2026-12-09**|**Human Demonstrations and RL Data Yield Different Chunking Effectiveness: Activity Sparsity as a Key Indicato**|Junshan Zhang Team|[2612.15903](http://arxiv.org/abs/2612.15903)|null|
+|**2026-12-09**|**Steer-S1: Scaling World-Action Models via Steerability Pretraining**|Ping Tan Team|[2612.15277](http://arxiv.org/abs/2612.15277)|null|
+|**2026-12-09**|**A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models**|Hong Zhang Team|[2612.15254](http://arxiv.org/abs/2612.15254)|null|
 |**2026-12-08**|**VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms**|Hashem Haghbayan Team|[2612.13613](http://arxiv.org/abs/2612.13613)|null|
 |**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|Kun Kuang Team|[2612.13611](http://arxiv.org/abs/2612.13611)|null|
 |**2026-12-08**|**MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks**|Ming-Hsuan Yang Team|[2612.13492](http://arxiv.org/abs/2612.13492)|null|
@@ -4361,6 +4381,26 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Natural Emergence of Cross-Modal Features in VLM Residual Streams**|Kristian Kersting Team|[2612.17128](http://arxiv.org/abs/2612.17128)|null|
+|**2026-12-10**|**Detective Eyes: Environment-Responsive Narrative Interfaces that Turn Looking into Storytelling**|Yoshio Ishiguro Team|[2612.17120](http://arxiv.org/abs/2612.17120)|null|
+|**2026-12-10**|**CaL-VCD: Candidate-Aware Localized Visual Contrastive Decoding for Hallucination Mitigation**|Xinqi Fan Team|[2612.16828](http://arxiv.org/abs/2612.16828)|**[link](https://github.com/mm-air/CaL-VCD)**|
+|**2026-12-10**|**SportsMM: A Sports Multimodal Understanding Benchmark with Controller-Augmented Reasoning Agent**|Lei Zhang Team|[2612.16825](http://arxiv.org/abs/2612.16825)|**[link](https://shijiezhang-research.github.io/SportsMM-website/)**|
+|**2026-12-10**|**Spatially-Aware Contrastive Representation Learning for Robust LVLM-Based Image Geolocation**|Jie Ma Team|[2612.16780](http://arxiv.org/abs/2612.16780)|null|
+|**2026-12-10**|**Ensembles of Vision-Language Models for Information Extraction from Historical Archival Records**|Gernot A. Fink Team|[2612.16771](http://arxiv.org/abs/2612.16771)|null|
+|**2026-12-10**|**MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model**|Xianglong Liu Team|[2612.16740](http://arxiv.org/abs/2612.16740)|null|
+|**2026-12-10**|**When Reasoning Overrides Seeing: Diagnosing Conflicts Between Visual Evidence and Reasoning Chains in Multimodal Judges**|Chao Li Team|[2612.16726](http://arxiv.org/abs/2612.16726)|null|
+|**2026-12-10**|**SOPAN: Turning Scene Understanding into Aerial Object Navigation**|Liqiang Nie Team|[2612.16723](http://arxiv.org/abs/2612.16723)|null|
+|**2026-12-10**|**Mitigating Numerical Hallucinations in LVLMs via Counting-Sensitive Visual Enhancement**|Chao Li Team|[2612.16722](http://arxiv.org/abs/2612.16722)|null|
+|**2026-12-10**|**Do VLMs See Space Beyond Their Own Viewpoint?**|Lamberto Ballan Team|[2612.16701](http://arxiv.org/abs/2612.16701)|null|
+|**2026-12-10**|**REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation**|Zhanpeng Jin Team|[2612.16579](http://arxiv.org/abs/2612.16579)|null|
+|**2026-12-10**|**OmniSG: Omni-modal Scene Graph Parser**|Shengqiong Wu Team|[2612.16466](http://arxiv.org/abs/2612.16466)|null|
+|**2026-12-10**|**Near-Miss Detection Verification with Retrieval-Augmented Vision Language Models**| Ban Team|[2612.16462](http://arxiv.org/abs/2612.16462)|null|
+|**2026-12-10**|**Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness**|Yue Yao Team|[2612.16456](http://arxiv.org/abs/2612.16456)|null|
+|**2026-12-10**|**ReasonGrasp: Grounded Vision-Language Reasoning for Constraint-Aware and Multi-Stage Task-Oriented Grasping**|Ahmad Kalhor Team|[2612.16436](http://arxiv.org/abs/2612.16436)|null|
+|**2026-12-10**|**ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation**|Lizi Liao Team|[2612.16368](http://arxiv.org/abs/2612.16368)|null|
+|**2026-12-10**|**Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent**|Jie Tang Team|[2612.16356](http://arxiv.org/abs/2612.16356)|null|
+|**2026-12-10**|**Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference**|Yun Liu Team|[2612.16326](http://arxiv.org/abs/2612.16326)|null|
+|**2026-12-10**|**RoCA: Recover-or-Calibrate Ambiguity-Aware Decoding for Hallucination Mitigation in Large Vision-Language Models**|Jie Feng Team|[2612.16296](http://arxiv.org/abs/2612.16296)|null|
 |**2026-12-08**|**GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning**|Kanzhi Wu Team|[2612.13697](http://arxiv.org/abs/2612.13697)|null|
 |**2026-12-08**|**ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inference over Solar-Powered LEO Satellite Networks**|Ozgur B. Akan Team|[2612.13674](http://arxiv.org/abs/2612.13674)|null|
 |**2026-12-08**|**Safe Deployment-Time Learning from Untrusted Users**|Bing Liu Team|[2612.13633](http://arxiv.org/abs/2612.13633)|null|
@@ -11201,6 +11241,26 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation**|Shizhou Zhang Team|[2612.17206](http://arxiv.org/abs/2612.17206)|null|
+|**2026-12-10**|**PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**|Daquan Zhou Team|[2612.17172](http://arxiv.org/abs/2612.17172)|**[link](https://dagroup-pku.github.io/PyRUA-Lean/coder/)**|
+|**2026-12-10**|**Real-Time VLAs with World Model Foresight**|Zhi Wang Team|[2612.17132](http://arxiv.org/abs/2612.17132)|null|
+|**2026-12-10**|**From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**|Tieniu Tan Team|[2612.17072](http://arxiv.org/abs/2612.17072)|**[link](https://robot-opensauce.github.io/)**|
+|**2026-12-10**|**DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**|Wenjun Wu Team|[2612.17024](http://arxiv.org/abs/2612.17024)|null|
+|**2026-12-10**|**MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos**|Xiangyang Ji Team|[2612.16918](http://arxiv.org/abs/2612.16918)|**[link](https://weiyu0726.github.io/midivla/)**|
+|**2026-12-10**|**Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning**|Chen Lv Team|[2612.16706](http://arxiv.org/abs/2612.16706)|null|
+|**2026-12-10**|**PhAIL: Real-Robot Policy Benchmarking from First Principles**|Alexander Sobol Team|[2612.16633](http://arxiv.org/abs/2612.16633)|**[link](https://phail.ai)**|
+|**2026-12-10**|**REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation**|Zhanpeng Jin Team|[2612.16579](http://arxiv.org/abs/2612.16579)|null|
+|**2026-12-10**|**Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control**|Yeonseok Lee Team|[2612.16461](http://arxiv.org/abs/2612.16461)|null|
+|**2026-12-10**|**FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models**|Li Du Team|[2612.16444](http://arxiv.org/abs/2612.16444)|null|
+|**2026-12-10**|**GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models**|Jiayu Chen Team|[2612.16438](http://arxiv.org/abs/2612.16438)|null|
+|**2026-12-10**|**SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery**|Chao Yao Team|[2612.16278](http://arxiv.org/abs/2612.16278)|null|
+|**2026-12-10**|**Visual State-Attention Stagnation for Detecting and Escaping VLA Failures**|Jonghyun Choi Team|[2612.16143](http://arxiv.org/abs/2612.16143)|**[link](https://hyeonbeomchoi.github.io/projects/vsas/)**|
+|**2026-12-10**|**How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies**|Wenqi Ren Team|[2612.16123](http://arxiv.org/abs/2612.16123)|null|
+|**2026-12-10**|**FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks**|Tao Huang Team|[2612.16070](http://arxiv.org/abs/2612.16070)|null|
+|**2026-12-10**|**Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models**|Stefano Ambrogio Team|[2612.15996](http://arxiv.org/abs/2612.15996)|null|
+|**2026-12-09**|**Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models**|Fei Wang Team|[2612.15873](http://arxiv.org/abs/2612.15873)|**[link](https://anonymous.4open.science/r/vla-gia-artifact-E4CF/)**|
+|**2026-12-09**|**FoosBench: A Real-Robot Adversarial Benchmark**|Hod Lipson Team|[2612.15836](http://arxiv.org/abs/2612.15836)|null|
+|**2026-12-09**|**Efficient Real-World RL Post-Training in OOD Environments**|Dmitry Berenson Team|[2612.15351](http://arxiv.org/abs/2612.15351)|null|
 |**2026-12-08**|**Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models**|Ponnurangam Kumaraguru Team|[2612.13645](http://arxiv.org/abs/2612.13645)|null|
 |**2026-12-08**|**VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms**|Hashem Haghbayan Team|[2612.13613](http://arxiv.org/abs/2612.13613)|null|
 |**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|Kun Kuang Team|[2612.13611](http://arxiv.org/abs/2612.13611)|null|
@@ -13800,6 +13860,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion**|Qiuguo Zhu Team|[2612.16671](http://arxiv.org/abs/2612.16671)|null|
+|**2026-12-10**|**BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy**|Kui Jia Team|[2612.16041](http://arxiv.org/abs/2612.16041)|null|
+|**2026-12-09**|**FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions**|Bowen Wen Team|[2612.15683](http://arxiv.org/abs/2612.15683)|null|
+|**2026-12-09**|**Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation**|Dengbo He Team|[2612.14487](http://arxiv.org/abs/2612.14487)|null|
+|**2026-12-09**|**Social touch from a humanoid robot can modulate medial frontal negativity**|Kazuhiro Ueda Team|[2612.14267](http://arxiv.org/abs/2612.14267)|null|
+|**2026-12-08**|**Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies**|Katja Mombaur Team|[2612.13867](http://arxiv.org/abs/2612.13867)|null|
 |**2026-12-08**|**Motion2Force: Motion-Conditioned Interaction-Force Augmentation for Humanoid Whole-Body Control**|Shaqi Luo Team|[2612.12764](http://arxiv.org/abs/2612.12764)|null|
 |**2026-12-08**|**MimicPhys: Execution-Aware Video Motion Capture for Humanoids with a Differentiable World Model**|Xiangru Huang Team|[2612.12622](http://arxiv.org/abs/2612.12622)|null|
 |**2026-12-08**|**ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies**|Geng Yuan Team|[2612.12375](http://arxiv.org/abs/2612.12375)|null|
@@ -14659,6 +14725,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction**|Yuxuan Xue Team|[2612.17239](http://arxiv.org/abs/2612.17239)|**[link](https://yuxuan-xue.com/upmimic)**|
+|**2026-12-10**|**REVEAL: Agentic In-Hand Manipulation for Visual Exploration**|Renjing Xu Team|[2612.16866](http://arxiv.org/abs/2612.16866)|**[link](https://reveal-inhand.github.io/)**|
+|**2026-12-10**|**REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation**|Zhanpeng Jin Team|[2612.16579](http://arxiv.org/abs/2612.16579)|null|
+|**2026-12-09**|**DexCoRe: Hand-Only Dexterous Retargeting from Offline Hand--Object Interactions**|Yilin Mo Team|[2612.14623](http://arxiv.org/abs/2612.14623)|null|
+|**2026-12-09**|**Dataset as Policy: Generalizing Dexterity through Agentic Composition**|Jianfei Yang Team|[2612.14378](http://arxiv.org/abs/2612.14378)|**[link](https://jingliangli.com/DaP/)**|
+|**2026-12-09**|**Principal Policy Refinement**|Claire Tomlin Team|[2612.14365](http://arxiv.org/abs/2612.14365)|null|
+|**2026-12-09**|**TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands**|Jianfei Yang Team|[2612.14276](http://arxiv.org/abs/2612.14276)|**[link](https://jingliangli.com/TACT/)**|
 |**2026-12-08**|**WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos**|Ping Tan Team|[2612.13359](http://arxiv.org/abs/2612.13359)|null|
 |**2026-12-08**|**Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs**|Yilin Mo Team|[2612.12606](http://arxiv.org/abs/2612.12606)|null|
 |**2026-12-07**|**HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks**|Shuo Yang Team|[2612.11989](http://arxiv.org/abs/2612.11989)|null|
