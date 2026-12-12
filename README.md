@@ -1,4 +1,4 @@
-## Updated on 2026.12.11
+## Updated on 2026.12.12
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -4384,12 +4384,13 @@
 |**2018-10-09**|**Robustness via Retrying: Closed-Loop Robotic Manipulation with Self-Supervised Learning**|Chelsea Finn Team|[1810.03043](http://arxiv.org/abs/1810.03043)|null|
 |**2017-10-27**|**Learning Robotic Manipulation of Granular Media**|Sergey Levine Team|[1709.02833](http://arxiv.org/abs/1709.02833)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## VLM
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding**|Danda Pani Paudel Team|[2612.17323](http://arxiv.org/abs/2612.17323)|**[link](https://insait-institute.github.io/EvidenceThinker/)**|
 |**2026-12-10**|**Natural Emergence of Cross-Modal Features in VLM Residual Streams**|Kristian Kersting Team|[2612.17128](http://arxiv.org/abs/2612.17128)|null|
 |**2026-12-10**|**Detective Eyes: Environment-Responsive Narrative Interfaces that Turn Looking into Storytelling**|Yoshio Ishiguro Team|[2612.17120](http://arxiv.org/abs/2612.17120)|null|
 |**2026-12-10**|**CaL-VCD: Candidate-Aware Localized Visual Contrastive Decoding for Hallucination Mitigation**|Xinqi Fan Team|[2612.16828](http://arxiv.org/abs/2612.16828)|**[link](https://github.com/mm-air/CaL-VCD)**|
@@ -11246,7 +11247,7 @@
 |**2024-04-19**|**VLP: A Survey on Vision-Language Pre-training**|Bo Xu Team|[2202.09061](http://arxiv.org/abs/2202.09061)|null|
 |**2022-10-07**|**Learning to Prompt for Vision-Language Models**|Ziwei Liu Team|[2109.01134](http://arxiv.org/abs/2109.01134)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## VLA
 
@@ -13867,7 +13868,7 @@
 |**2022-08-16**|**A Dataset for Interactive Vision-Language Navigation with Unknown Command Feasibility**|Bryan A. Plummer Team|[2202.02312](http://arxiv.org/abs/2202.02312)|null|
 |**2017-04-25**|**An Analysis of Action Recognition Datasets for Language and Vision Tasks**|Frank Keller Team|[1704.07129](http://arxiv.org/abs/1704.07129)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Humanoid
 
@@ -14734,12 +14735,13 @@
 |**2016-07-19**|**Design and implementation of computational platform for social-humanoid robot Lumen as an exhibition guide in Electrical Engineering Days 2015**|Ary Setijadi Prihatmanto Team|[1607.04763](http://arxiv.org/abs/1607.04763)|null|
 |**2016-11-18**|**Gaze Stabilization for Humanoid Robots: a Comprehensive Framework**|Lorenzo Natale Team|[1411.3525](http://arxiv.org/abs/1411.3525)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Dexterous
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations**|Zhenjia Xu Team|[2612.17334](http://arxiv.org/abs/2612.17334)|null|
 |**2026-12-10**|**UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction**|Yuxuan Xue Team|[2612.17239](http://arxiv.org/abs/2612.17239)|**[link](https://yuxuan-xue.com/upmimic)**|
 |**2026-12-10**|**REVEAL: Agentic In-Hand Manipulation for Visual Exploration**|Renjing Xu Team|[2612.16866](http://arxiv.org/abs/2612.16866)|**[link](https://reveal-inhand.github.io/)**|
 |**2026-12-10**|**REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation**|Zhanpeng Jin Team|[2612.16579](http://arxiv.org/abs/2612.16579)|null|
@@ -15491,5 +15493,5 @@
 |**2018-06-27**|**Learning Complex Dexterous Manipulation with Deep Reinforcement Learning and Demonstrations**|Sergey Levine Team|[1709.10087](http://arxiv.org/abs/1709.10087)|**[link](https://sites.google.com/view/deeprl-dexterous-manipulation)**|
 |**2017-03-21**|**Learning Dexterous Manipulation for a Soft Robotic Hand from Human Demonstration**|Pieter Abbeel Team|[1603.06348](http://arxiv.org/abs/1603.06348)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
