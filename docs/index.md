@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.14
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Manipulation
@@ -4411,7 +4411,7 @@ layout: default
 |**2026-12-10**|**Do VLMs See Space Beyond Their Own Viewpoint?**|Lamberto Ballan Team|[2612.16701](http://arxiv.org/abs/2612.16701)|null|
 |**2026-12-10**|**REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation**|Zhanpeng Jin Team|[2612.16579](http://arxiv.org/abs/2612.16579)|null|
 |**2026-12-10**|**OmniSG: Omni-modal Scene Graph Parser**|Shengqiong Wu Team|[2612.16466](http://arxiv.org/abs/2612.16466)|null|
-|**2026-12-10**|**Near-Miss Detection Verification with Retrieval-Augmented Vision Language Models**| Ban Team|[2612.16462](http://arxiv.org/abs/2612.16462)|null|
+|**2026-12-10**|**Near-Miss Detection Verification with Retrieval-Augmented Vision Language Models**|Ban Team|[2612.16462](http://arxiv.org/abs/2612.16462)|null|
 |**2026-12-10**|**Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness**|Yue Yao Team|[2612.16456](http://arxiv.org/abs/2612.16456)|null|
 |**2026-12-10**|**ReasonGrasp: Grounded Vision-Language Reasoning for Constraint-Aware and Multi-Stage Task-Oriented Grasping**|Ahmad Kalhor Team|[2612.16436](http://arxiv.org/abs/2612.16436)|null|
 |**2026-12-10**|**ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation**|Lizi Liao Team|[2612.16368](http://arxiv.org/abs/2612.16368)|null|
