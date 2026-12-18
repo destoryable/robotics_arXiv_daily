@@ -2,13 +2,19 @@
 layout: default
 ---
 
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Manipulation
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**SOLAR: Neural Operator Training with Solver Online Labeling and Replay**|Eduardo Gildin Team|[2612.27738](http://arxiv.org/abs/2612.27738)|null|
+|**2026-12-16**|**Inlining MLIR with Machine Learning Guided Optimization**|Sunita Chandrasekaran Team|[2612.27620](http://arxiv.org/abs/2612.27620)|null|
+|**2026-12-16**|**Benchmarking Deep Reinforcement Learning With Runtime Safety Monitoring for Cartesian Path Tracking of Free-Floating Space Robot Manipulators**|Eric Guiffo Kaigom Team|[2612.27559](http://arxiv.org/abs/2612.27559)|null|
+|**2026-12-16**|**End-to-End Test-Time Training for Object Navigation**|Sifei Liu Team|[2612.27496](http://arxiv.org/abs/2612.27496)|null|
+|**2026-12-16**|**COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks**|Yunsung Lee Team|[2612.27404](http://arxiv.org/abs/2612.27404)|**[link](https://worv-ai.github.io/COOK-E/)**|
+|**2026-12-16**|**ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation**|Dieter Fox Team|[2612.27334](http://arxiv.org/abs/2612.27334)|null|
 |**2026-12-16**|**MOSAIC: Benchmarking Late-Bound Robotic Manipulation**|Yue Wang Team|[2612.27226](http://arxiv.org/abs/2612.27226)|null|
 |**2026-12-16**|**Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems**|Marco Pavone Team|[2612.27056](http://arxiv.org/abs/2612.27056)|null|
 |**2026-12-16**|**HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction**|Teresa Lyu Team|[2612.27022](http://arxiv.org/abs/2612.27022)|null|
@@ -17,7 +23,7 @@ layout: default
 |**2026-12-16**|**Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation**|Guanbin Li Team|[2612.26742](http://arxiv.org/abs/2612.26742)|**[link](https://legend717.github.io/astra-guide-vla-website/)**|
 |**2026-12-16**|**Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation**|Pheng-Ann Heng Team|[2612.26675](http://arxiv.org/abs/2612.26675)|null|
 |**2026-12-16**|**Neural Control of Nonlinear Systems with Guaranteed Stability via Direct Parameterization and Lipschitz Bound**|Quoc Chi Nguyen Team|[2612.26351](http://arxiv.org/abs/2612.26351)|null|
-|**2026-12-16**|**RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks**|Bo Zhao Team|[2612.26252](http://arxiv.org/abs/2612.26252)|null|
+|**2026-12-17**|**RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks**|Bo Zhao Team|[2612.26252](http://arxiv.org/abs/2612.26252)|null|
 |**2026-12-16**|**APSNet: Adaptive Priority Safety Network for Safety-Critical Control with Multiple Constraints**|Xiao He Team|[2612.26229](http://arxiv.org/abs/2612.26229)|null|
 |**2026-12-16**|**Correct Me (Not): Effect of Robot Motion Predictability on Human Corrections**|Kim Baraka Team|[2612.26165](http://arxiv.org/abs/2612.26165)|null|
 |**2026-12-16**|**asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger**|Chaoyang Song Team|[2612.26141](http://arxiv.org/abs/2612.26141)|null|
@@ -4442,6 +4448,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Reading the Up Axis in the Gripper Plane: What Should a Vision-Language Model Report?**|Ruqi Huang Team|[2612.27774](http://arxiv.org/abs/2612.27774)|null|
+|**2026-12-17**|**Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting**|Prathap Selvakumar Team|[2612.27750](http://arxiv.org/abs/2612.27750)|null|
+|**2026-12-17**|**TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition**|Sathyanarayanan N. Aakur Team|[2612.27717](http://arxiv.org/abs/2612.27717)|null|
+|**2026-12-17**|**Pantin: Predicting 3D Articulations From Continuous Representations**|Maks Ovsjanikov Team|[2612.27679](http://arxiv.org/abs/2612.27679)|**[link](https://lmartinez2001.github.io/pantin/)**|
+|**2026-12-17**|**Zero-Shot Document Image Quality Assessment from a Vision-Language Model's Internal States**|Dimitrios Dimitriadis Team|[2612.27669](http://arxiv.org/abs/2612.27669)|null|
+|**2026-12-16**|**SkipBand: Training VLMs on Questions That Are Hard, but Not Too Hard**|Harish Kashyap Team|[2612.27653](http://arxiv.org/abs/2612.27653)|null|
+|**2026-12-16**|**Beyond Object-Centric Explanations: A Mechanistic View of Spatial Reasoning in Vision-Language Models**|Jesse Thomason Team|[2612.27517](http://arxiv.org/abs/2612.27517)|null|
+|**2026-12-16**|**VLM-Guided Cross-Encoders for Scalable Search Relevance**|Roberto Konow Team|[2612.27420](http://arxiv.org/abs/2612.27420)|null|
+|**2026-12-16**|**Interpret Like A Radiologist: Deliberative (System 2) Inference for Medical Vision-Language Models**|Florence X. Doo Team|[2612.27418](http://arxiv.org/abs/2612.27418)|null|
+|**2026-12-16**|**COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks**|Yunsung Lee Team|[2612.27404](http://arxiv.org/abs/2612.27404)|**[link](https://worv-ai.github.io/COOK-E/)**|
 |**2026-12-16**|**Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking**|Hilde Kühne Team|[2612.27166](http://arxiv.org/abs/2612.27166)|null|
 |**2026-12-16**|**BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI**|Xiaoqian Jiang Team|[2612.27086](http://arxiv.org/abs/2612.27086)|**[link](https://lanqz7766.github.io/BrainTRACE-v2/)**|
 |**2026-12-16**|**Act to See: Evolving Articulated Memory for Vision-Language Manipulation**|Fangneng Zhan Team|[2612.27082](http://arxiv.org/abs/2612.27082)|null|
@@ -11381,6 +11397,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Improving Generalist Policies via Contrastive Flow at Test-Time**|Unnat Jain Team|[2612.27445](http://arxiv.org/abs/2612.27445)|null|
+|**2026-12-16**|**COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks**|Yunsung Lee Team|[2612.27404](http://arxiv.org/abs/2612.27404)|**[link](https://worv-ai.github.io/COOK-E/)**|
+|**2026-12-16**|**ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation**|Dieter Fox Team|[2612.27334](http://arxiv.org/abs/2612.27334)|null|
 |**2026-12-16**|**Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation**|Guanbin Li Team|[2612.26742](http://arxiv.org/abs/2612.26742)|**[link](https://legend717.github.io/astra-guide-vla-website/)**|
 |**2026-12-16**|**Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation**|Pheng-Ann Heng Team|[2612.26675](http://arxiv.org/abs/2612.26675)|null|
 |**2026-12-16**|**Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies**|Xueqian Wang Team|[2612.26459](http://arxiv.org/abs/2612.26459)|null|
