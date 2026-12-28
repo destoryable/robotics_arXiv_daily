@@ -4665,7 +4665,7 @@
 |**2026-12-22**|**FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning**|Zhenyu Liao Team|[2612.36461](http://arxiv.org/abs/2612.36461)|**[link](https://xiyuanyang45.github.io/FlashRobo/)**|
 |**2026-12-22**|**SAX: Advancing Video Diffusion Models for Sequential Action Execution**|Shiliang Zhang Team|[2612.36432](http://arxiv.org/abs/2612.36432)|null|
 |**2026-12-22**|**Does One Prompt Represent a Physical Scenario? Physics Evaluation through Prompt Sets**|Jun Dai Team|[2612.36424](http://arxiv.org/abs/2612.36424)|**[link](https://jundai.me/Phys-Under-Video-Gen/)**|
-|**2026-12-22**|**RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?**| ZYT AI Team Team|[2612.36406](http://arxiv.org/abs/2612.36406)|null|
+|**2026-12-22**|**RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?**|ZYT AI Team Team|[2612.36406](http://arxiv.org/abs/2612.36406)|null|
 |**2026-12-22**|**ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting**|Yihong Zhao Team|[2612.36391](http://arxiv.org/abs/2612.36391)|null|
 |**2026-12-22**|**Benchmark accuracy conceals visual and textual vulnerabilities in vision-language models for pathology**|Yongbing Zhang Team|[2612.36374](http://arxiv.org/abs/2612.36374)|null|
 |**2026-12-22**|**Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs**|Sergey Zakharov Team|[2612.36361](http://arxiv.org/abs/2612.36361)|**[link](https://raiden.tri.global)**|
@@ -11762,7 +11762,7 @@
 |**2026-12-22**|**MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs**|Sehoon Ha Team|[2612.36166](http://arxiv.org/abs/2612.36166)|null|
 |**2026-12-22**|**HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own**|Guy Tevet Team|[2612.36163](http://arxiv.org/abs/2612.36163)|null|
 |**2026-12-22**|**Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting**|Tae-Kyun Kim Team|[2612.36153](http://arxiv.org/abs/2612.36153)|null|
-|**2026-12-21**|**Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge**| Huawei Noah EAI Team Team|[2612.35965](http://arxiv.org/abs/2612.35965)|null|
+|**2026-12-21**|**Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge**|Huawei Noah EAI Team Team|[2612.35965](http://arxiv.org/abs/2612.35965)|null|
 |**2026-12-21**|**Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial**|Moayed Daniel Daneshyari Team|[2612.35884](http://arxiv.org/abs/2612.35884)|null|
 |**2026-12-21**|**RT-Glance: Context-Aware Adaptive Reasoning for Driving VLAs**|Liangkai Liu Team|[2612.35707](http://arxiv.org/abs/2612.35707)|null|
 |**2026-12-21**|**Scaling Reinforcement Learning in World Models for Generalist Embodied Agents**|Qian Wang Team|[2612.35592](http://arxiv.org/abs/2612.35592)|null|
