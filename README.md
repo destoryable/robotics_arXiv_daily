@@ -4667,6 +4667,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**SLIDE: Semantic Layout Information Decodability and Evolution in Vision-Language Models for Document Understanding**|Mohamed Cheriet Team|[2612.51009](http://arxiv.org/abs/2612.51009)|null|
 |**2026-12-31**|**Splice: Vision-Language Models Share Perception, Not Reasoning**|Jingtong Hu Team|[2612.50862](http://arxiv.org/abs/2612.50862)|null|
 |**2026-12-31**|**LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees**|Katsushi Ikeuchi Team|[2612.50728](http://arxiv.org/abs/2612.50728)|null|
 |**2026-12-31**|**TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents**|Yi Wang Team|[2612.50648](http://arxiv.org/abs/2612.50648)|null|
@@ -11909,6 +11910,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers**|Chenyang Si Team|[2612.51119](http://arxiv.org/abs/2612.51119)|null|
+|**2026-12-31**|**Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms**|Jimmy Ba Team|[2612.51061](http://arxiv.org/abs/2612.51061)|null|
+|**2026-12-31**|**CFG-DAgger: Learning from Corrections, Steering Away from Mistakes**|Jie Hu Team|[2612.51021](http://arxiv.org/abs/2612.51021)|null|
 |**2026-12-31**|**LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees**|Katsushi Ikeuchi Team|[2612.50728](http://arxiv.org/abs/2612.50728)|null|
 |**2026-12-31**|**StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies**|Xuji Zhang Team|[2612.50662](http://arxiv.org/abs/2612.50662)|null|
 |**2026-12-31**|**Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes**|Alexander Heinecke Team|[2612.50598](http://arxiv.org/abs/2612.50598)|null|
@@ -14763,6 +14767,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation**|Kaveh Akbari Hamed Team|[2612.51062](http://arxiv.org/abs/2612.51062)|null|
 |**2026-12-31**|**SafeRuna: A Benchmark for Safe Robot Motion Execution under Dynamic Human Intrusions**|Changxin Huang Team|[2612.50642](http://arxiv.org/abs/2612.50642)|null|
 |**2026-12-31**|**Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots**|Yi Zhang Team|[2612.50307](http://arxiv.org/abs/2612.50307)|null|
 |**2026-12-31**|**DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions**|Beomjoon Kim Team|[2612.49972](http://arxiv.org/abs/2612.49972)|**[link](https://dots-humanoid.pages.dev/)**|
